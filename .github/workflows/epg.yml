@@ -32,14 +32,16 @@ jobs:
           echo "tools/build_epg.py : dernière version OK"
       - name: Générer le guide
         run: python tools/build_epg.py
+      - name: Générer la liste de chaînes pour Kodi
+        run: python tools/build_m3u.py
       - name: Publier sur la branche epg (un seul commit, l'historique ne grossit pas)
         run: |
-          cp epg.xml.gz /tmp/epg.xml.gz
+          cp epg.xml.gz channels.m3u /tmp/
           git config user.name "epg-bot"
           git config user.email "epg-bot@users.noreply.github.com"
           git checkout --orphan epg-pub
           git rm -rf . > /dev/null
-          cp /tmp/epg.xml.gz .
-          git add epg.xml.gz
+          cp /tmp/epg.xml.gz /tmp/channels.m3u .
+          git add epg.xml.gz channels.m3u
           git commit -m "Guide TV $(date -u '+%Y-%m-%d %H:%M') UTC"
           git push --force origin epg-pub:epg
