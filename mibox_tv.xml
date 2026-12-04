@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Raccourcis télécommande Mi Box pour Estuary TV.
+  À copier dans : Android/data/org.xbmc.kodi/files/.kodi/userdata/keymaps/mibox_tv.xml
+  puis redémarrer Kodi.
+
+  Direct plein écran : haut / bas = chaîne suivante / précédente ; OK = options de lecture.
+  Vidéo / replay plein écran : OK = options de lecture (progression, audio, sous-titres, image, Stop).
+  Retour (non modifié, comportement Kodi) : ferme les options, puis quitte le plein écran en laissant la lecture continuer.
+  Volume, appui long sur OK : comportement Kodi inchangé.
+-->
+<keymap>
+	<FullscreenLiveTV>
+		<keyboard>
+			<up>ChannelUp</up>
+			<down>ChannelDown</down>
+			<return>OSD</return>
+			<enter>OSD</enter>
+		</keyboard>
+	</FullscreenLiveTV>
+	<FullscreenVideo>
+		<keyboard>
+			<return>OSD</return>
+			<enter>OSD</enter>
+		</keyboard>
+	</FullscreenVideo>
+</keymap>
