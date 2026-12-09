@@ -94,9 +94,11 @@ def load_module_live():
             if not isinstance(d, dict):
                 continue
             resolver = d.get("resolver")
+            xmltv_id = d.get("xmltv_id")
             if not resolver and isinstance(d.get("available_languages"), dict):
                 langs = [v for v in d["available_languages"].values() if isinstance(v, dict) and v.get("resolver")]
                 resolver = langs[0]["resolver"] if langs else None
+                xmltv_id = xmltv_id or (langs[0].get("xmltv_id") if langs else None)
             if not isinstance(resolver, str):
                 continue                                    # entrée de menu (dossier), pas une chaîne
             label = d.get("label") if isinstance(d.get("label"), str) else key
@@ -105,11 +107,30 @@ def load_module_live():
                 "key": key, "country": country, "label": label.strip(), "resolver": resolver,
                 "enabled": d.get("enabled", True) is not False,
                 "group": d.get("m3u_group"),
+                "xmltv_id": xmltv_id if isinstance(xmltv_id, str) else None,
+                "guide": sk,                                  # ex. « fr_live » : sert à choisir le fichier de guide du module
                 "url": resolver_to_url(resolver, key),
                 "logo": RAW + "resources/media/" + thumb if isinstance(thumb, str) else None,
             })
     print(f"Module : {len(records)} chaînes en direct ({sum(1 for r in records if r['country'] == 'fr')} françaises)")
     return records
+
+
+def guide_templates():
+    """Adresses des fichiers de guide journaliers du module, par groupe (« fr_live » -> .../tv_guide_fr_{}.xml).
+    Lues dans le module lui-même (resources/lib/xmltv.py), avec une valeur de secours."""
+    base = "https://raw.githubusercontent.com/Catch-up-TV-and-More/xmltv/master/tv_guide_{}_{{}}.xml"
+    default = {f"{cc}_live": base.format(cc) for cc in ("fr", "be", "ch", "uk", "it", "wo")}
+    try:
+        for n in ast.parse(fetch("resources/lib/xmltv.py")).body:
+            if isinstance(n, ast.Assign) and getattr(n.targets[0], "id", "") == "xmltv_infos":
+                infos = _lit(n.value) or {}
+                found = {k: v["url"] for k, v in infos.items()
+                         if isinstance(v, dict) and v.get("method") == "CUTV_xmltv_github" and v.get("url")}
+                return found or default
+    except Exception as ex:
+        print(f"Guide Kodi : modèles d'adresses du module illisibles ({ex}), valeurs par défaut utilisées")
+    return default
 
 
 def excluded(rec):
@@ -133,6 +154,10 @@ def slug(s):
 
 def load_kodi_channels(channels_json):
     """Liste finale des chaînes (dictionnaires au format channels.json) disponibles dans Kodi."""
+    if not os.path.isfile(channels_json):
+        print(f"ERREUR : {channels_json} est introuvable. Ce fichier (liste des chaînes) doit être à la racine du dépôt, "
+              "sur la branche principale. Le guide n'a pas été régénéré.", file=sys.stderr)
+        sys.exit(1)
     base = json.load(open(channels_json, encoding="utf-8"))
     try:
         records = load_module_live()
@@ -181,8 +206,8 @@ def load_kodi_channels(channels_json):
             skipped.append(c["name"])
             continue
         used.add(id(rec))
-        out.append(dict(c, kodiUrl=link or rec["url"], kodiLogo=rec["logo"],
-                        kodiGroup=kodi_group(c.get("categories", []))))
+        out.append(dict(c, kodiUrl=link or rec["url"], kodiLogo=rec["logo"], kodiXmltvId=rec["xmltv_id"],
+                        kodiGuide=rec["guide"], kodiGroup=kodi_group(c.get("categories", []))))
 
     new = []
     for r in records:
@@ -193,7 +218,8 @@ def load_kodi_channels(channels_json):
             continue
         cats = ["TNT"] if r["group"] == "TNT" else (["Locales"] if r["group"] == "Région" else ["Autres"])
         out.append({"id": "kodi-" + slug(r["key"]), "name": r["label"], "categories": cats, "epgNames": [r["label"]],
-                    "kodiUrl": r["url"], "kodiLogo": r["logo"], "kodiGroup": kodi_group(cats)})
+                    "kodiUrl": r["url"], "kodiLogo": r["logo"], "kodiXmltvId": r["xmltv_id"], "kodiGuide": r["guide"],
+                    "kodiGroup": kodi_group(cats)})
         new.append(r["label"])
 
     foreign_missing = sum(1 for r in records if r["country"] != "fr" and not excluded(r) and id(r) not in used)
