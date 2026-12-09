@@ -2,14 +2,16 @@
 """Génère epg.xml.gz : le guide TV des chaînes disponibles dans Kodi (module Catch-up TV & More).
 La liste des chaînes vient de kodi_channels.py : channels.json filtré sur ce que propose le module, plus les chaînes
 françaises nouvelles du module (elles passent par la même association automatique des images Free TV).
-Sources : Free TV (API du guide, prioritaire) + XMLTV France (xmltvfr.fr) pour les autres chaînes et les logos.
-Le fichier produit est petit (36 h) et sert uniquement à Kodi (PVR IPTV Simple Client)."""
+Sources, par chaîne et dans cet ordre : Free TV (prioritaire), puis le guide du module Catch-up TV & More (relais si Free
+est en panne ou incomplet), puis XMLTV France (xmltvfr.fr, aussi utilisé pour les logos). On garde la première source qui
+couvre au moins 80 % des 24 h à venir, sinon la meilleure.
+Le fichier produit est petit (24 h) et sert uniquement à Kodi (PVR IPTV Simple Client)."""
 import bisect, concurrent.futures, difflib, gzip, io, json, os, re, sys, time, unicodedata, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from kodi_channels import load_kodi_channels
+from kodi_channels import load_kodi_channels, guide_templates
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHANNELS = os.environ.get("CHANNELS_JSON", os.path.join(ROOT, "channels.json"))
@@ -17,8 +19,9 @@ OUT = os.environ.get("EPG_OUT", os.path.join(ROOT, "epg.xml.gz"))
 XMLTV_URLS = [u for u in os.environ.get(
     "XMLTV_URLS", "https://xmltvfr.fr/xmltv/xmltv_fr.xml.gz,https://xmltvfr.fr/xmltv/xmltv.xml.gz").split(",") if u]
 FREE_BASE = os.environ.get("FREE_EPG_BASE", "https://api.oqee.net/api/v1/epg/all/")
-FREE_HOURS = int(os.environ.get("FREE_HOURS", "36"))
-HORIZON = timedelta(hours=int(os.environ.get("HORIZON_HOURS", "36")))
+FREE_HOURS = int(os.environ.get("FREE_HOURS", "24"))
+HORIZON = timedelta(hours=int(os.environ.get("HORIZON_HOURS", "24")))
+MIN_COVER = float(os.environ.get("MIN_COVER", "0.8"))      # part des 24 h qu'une source doit couvrir pour être jugée fiable
 UTC = timezone.utc
 UA = {"User-Agent": "Mozilla/5.0 (compatible; TNTHub-EPG)", "Accept": "*/*"}
 
@@ -236,7 +239,81 @@ def borrow_images(channels, merged, free_ids_done, all_free):
         print(f"Non associées ({len(failed)}) :", "; ".join(failed[:30]))
 
 
-SCRIPT_VERSION = "2026-12-04 v5 chaînes filtrées sur Kodi (dynamique) + images Free TV prioritaires + https"
+# ---------- Guide du module Catch-up TV & More (relais de Free TV) ----------
+def fetch_kodi_guide(channels, now):
+    """Programmes tirés des fichiers de guide journaliers du module (GitHub). Ne lève jamais d'exception."""
+    t0 = time.time()
+    try:
+        from zoneinfo import ZoneInfo
+        templates = guide_templates()
+        wanted = {}                                   # groupe -> {xmltv_id: [identifiants de nos chaînes]}
+        for c in channels:
+            g, x = c.get("kodiGuide"), c.get("kodiXmltvId")
+            if g in templates and x:
+                wanted.setdefault(g, {}).setdefault(x, []).append(c["id"])
+        end = now + HORIZON
+        paris = ZoneInfo("Europe/Paris")
+        days = sorted({(now - timedelta(days=1)).astimezone(paris).date(), now.astimezone(paris).date(),
+                       end.astimezone(paris).date()})
+        progs = {}
+        for g, ids in wanted.items():
+            for d in days:
+                url = templates[g].format(d.strftime("%Y%m%d"))
+                try:
+                    n = 0
+                    with http_open(url, 60) as r:
+                        for _, el in ET.iterparse(r, events=("end",)):
+                            if el.tag == "programme":
+                                apps = ids.get(el.get("channel"))
+                                if apps:
+                                    s, e = parse_t(el.get("start")), parse_t(el.get("stop"))
+                                    if s and e and e > now and s < end:
+                                        pic = el.find("icon")
+                                        item = (s, e, el.findtext("title") or "", el.findtext("desc"),
+                                                pic.get("src") if pic is not None else None)
+                                        for a in apps:
+                                            progs.setdefault(a, {})[s] = item
+                                        n += 1
+                                el.clear()
+                    print(f"Guide Kodi {g} {d} : {n} programmes utiles")
+                except Exception as ex:
+                    print(f"Guide Kodi {g} {d} indisponible : {ex}")
+        print(f"Guide Kodi : {len(progs)} chaînes ({time.time()-t0:.0f} s)")
+        return progs
+    except Exception as ex:
+        print(f"Guide Kodi : erreur inattendue ({ex}), source ignorée", file=sys.stderr)
+        return {}
+
+
+def coverage(prog, now, end):
+    """Part de la fenêtre [now, end] couverte par les programmes (0 à 1)."""
+    tot = 0.0
+    for s, e, *_ in prog.values():
+        a, b = max(s, now), min(e, end)
+        if b > a:
+            tot += (b - a).total_seconds()
+    return tot / (end - now).total_seconds()
+
+
+def choose_sources(channels, free, kodi, xmltv, now):
+    """Par chaîne : Free TV, sinon le guide du module, sinon xmltvfr (première source assez complète, sinon la meilleure)."""
+    end = now + HORIZON
+    merged, used = {}, {"Free TV": [], "Kodi (module)": [], "xmltvfr": []}
+    for c in channels:
+        cands = [(n, p, coverage(p, now, end)) for n, p in
+                 (("Free TV", free.get(c["id"])), ("Kodi (module)", kodi.get(c["id"])), ("xmltvfr", xmltv.get(c["id"]))) if p]
+        if not cands:
+            continue
+        pick = next((x for x in cands if x[2] >= MIN_COVER), None) or max(cands, key=lambda x: x[2])
+        merged[c["id"]] = pick[1]
+        used[pick[0]].append(c["name"])
+    print("Sources retenues par chaîne : " + ", ".join(f"{k} {len(v)}" for k, v in used.items()))
+    if used["Kodi (module)"]:
+        print("  Relais Kodi pour :", ", ".join(used["Kodi (module)"][:40]))
+    return merged
+
+
+SCRIPT_VERSION = "2026-12-09 v6 relais guide Kodi si Free en panne + 24 h + chaînes filtrées sur Kodi"
 
 
 def main():
@@ -244,13 +321,13 @@ def main():
     channels = load_kodi_channels(CHANNELS)
     now = datetime.now(UTC)
     t0 = time.time()
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:      # téléchargements simultanés
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:      # téléchargements simultanés
         f_xml = pool.submit(fetch_xmltv, channels, now)
         f_free = pool.submit(fetch_free, channels, now)
-        (xml_progs, icons), (free_progs, all_free) = f_xml.result(), f_free.result()
+        f_kodi = pool.submit(fetch_kodi_guide, channels, now)
+        (xml_progs, icons), (free_progs, all_free), kodi_progs = f_xml.result(), f_free.result(), f_kodi.result()
     print(f"Sources récupérées en {time.time()-t0:.0f} s")
-    merged = dict(xml_progs)
-    merged.update({k: v for k, v in free_progs.items() if v})   # Free TV prioritaire
+    merged = choose_sources(channels, free_progs, kodi_progs, xml_progs, now)
     if all_free:
         known = {str(m.group(1)) for c in channels for m in [re.search(r"included_channels/(\d+)", c.get("freeUrl") or "")] if m}
         known |= {str(c["freeEpgId"]) for c in channels if c.get("freeEpgId")}
