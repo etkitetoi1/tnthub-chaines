@@ -1,0 +1,12 @@
+# Chaînes à retirer de la liste Kodi, une par ligne (le nom tel qu'il s'affiche dans la grille).
+# Les accents et majuscules n'ont pas d'importance. Les lignes qui commencent par # sont ignorées.
+#
+# Exemples (à décommenter en retirant le # si la chaîne ne s'ouvre pas depuis la France) :
+# Één
+# Canvas
+# Ketnet
+# RTS Info
+#
+# Pour AJOUTER une chaîne écartée par défaut (fournisseur réservé à son pays : My5, Channel 4, STV, RTBF), mettez un + devant :
+# +Channel 5
+# +La Deux
