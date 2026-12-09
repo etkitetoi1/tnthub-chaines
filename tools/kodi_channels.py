@@ -28,6 +28,13 @@ RAW = f"https://raw.githubusercontent.com/{REPO}/{REF}/"
 PLUGIN = "plugin://plugin.video.catchuptvandmore"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; guide-tv)"}
 GROUP_ORDER = {"TNT": 0, "Régions": 1, "Autres": 2}
+# Pays étrangers dont TOUTES les chaînes du module sont ajoutées automatiquement (hors exclusions ci-dessous).
+EXTRA_COUNTRIES = [x for x in os.environ.get("KODI_EXTRA_COUNTRIES", "be,ch,es,uk").split(",") if x]
+# Fournisseurs écartés par défaut car réservés à leur pays (d'après le module et l'usage courant ; non testé depuis la France).
+# Pour en réactiver un : ligne « +Nom de la chaîne » dans chaines_exclues.txt, ou variable KODI_EXCLUDED_MODULES.
+DEFAULT_EXCLUDED_MODULES = {x for x in os.environ.get(
+    "KODI_EXCLUDED_MODULES", "my5,channel4,stv,uktvplay,rtbf").split(",") if x}
+RULES_FILE = "chaines_exclues.txt"
 
 
 def norm(s):
@@ -107,6 +114,7 @@ def load_module_live():
                 "key": key, "country": country, "label": label.strip(), "resolver": resolver,
                 "enabled": d.get("enabled", True) is not False,
                 "group": d.get("m3u_group"),
+                "module": resolver.split(":")[0].rsplit("/", 1)[-1],
                 "xmltv_id": xmltv_id if isinstance(xmltv_id, str) else None,
                 "guide": sk,                                  # ex. « fr_live » : sert à choisir le fichier de guide du module
                 "url": resolver_to_url(resolver, key),
@@ -114,6 +122,26 @@ def load_module_live():
             })
     print(f"Module : {len(records)} chaînes en direct ({sum(1 for r in records if r['country'] == 'fr')} françaises)")
     return records
+
+
+def read_rules(channels_json):
+    """chaines_exclues.txt (à côté de channels.json) : « Nom » = retirer cette chaîne, « +Nom » = forcer son ajout.
+    Lignes vides et lignes commençant par # ignorées."""
+    path = os.path.join(os.path.dirname(os.path.abspath(channels_json)), RULES_FILE)
+    excl, force = set(), set()
+    if os.path.isfile(path):
+        for line in open(path, encoding="utf-8"):
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            (force if line.startswith("+") else excl).add(norm(line.lstrip("+")))
+    return excl, force
+
+
+def country_of(url):
+    k = url_key(url)
+    parts = k[0].split("/") if k else []
+    return parts[4] if len(parts) > 4 else ""
 
 
 def guide_templates():
@@ -171,6 +199,7 @@ def load_kodi_channels(channels_json):
         print(f"Repli : {len(out)} chaînes")
         return out
 
+    excl, force = read_rules(channels_json)
     by_url = {url_key(r["url"]): r for r in records}
     by_name = {}
     for r in records:
@@ -222,8 +251,33 @@ def load_kodi_channels(channels_json):
                     "kodiGroup": kodi_group(cats)})
         new.append(r["label"])
 
+    # chaînes étrangères ajoutées automatiquement (pays EXTRA_COUNTRIES), hors exclusions
+    extra = []
+    have = {norm(x["name"]) for x in out} | {norm(e) for x in out for e in x.get("epgNames", [])}
+    for r in records:
+        if r["country"] not in EXTRA_COUNTRIES or id(r) in used or excluded(r) or norm(r["label"]) in have:
+            continue
+        forced = norm(r["label"]) in force
+        if r["module"] in DEFAULT_EXCLUDED_MODULES and not forced:
+            continue
+        out.append({"id": f"{r['country']}_{slug(r['key'])}", "name": r["label"], "categories": ["Chaînes étrangères"],
+                    "epgNames": [r["label"]], "kodiUrl": r["url"], "kodiLogo": r["logo"], "kodiXmltvId": r["xmltv_id"],
+                    "kodiGuide": r["guide"], "kodiGroup": "Autres"})
+        have.add(norm(r["label"]))
+        used.add(id(r))
+        extra.append(r["label"])
+    # règles de l'utilisateur : retrait des chaînes listées dans chaines_exclues.txt
+    removed = [x["name"] for x in out if norm(x["name"]) in excl]
+    out = [x for x in out if norm(x["name"]) not in excl]
+    for x in out:
+        x["kodiCountry"] = country_of(x["kodiUrl"])
+    if extra:
+        print(f"  Chaînes étrangères ajoutées automatiquement ({', '.join(EXTRA_COUNTRIES)}) : {len(extra)}")
+    if removed:
+        print("  Retirées par chaines_exclues.txt :", ", ".join(removed))
+
     foreign_missing = sum(1 for r in records if r["country"] != "fr" and not excluded(r) and id(r) not in used)
-    print(f"Chaînes retenues : {len(out)} (dont {len(new)} nouvelles chaînes françaises ajoutées automatiquement)")
+    print(f"Chaînes retenues : {len(out)} (dont {len(new)} nouvelles chaînes françaises et {len(extra)} chaînes étrangères ajoutées automatiquement)")
     if new:
         print("  Nouvelles françaises :", ", ".join(new))
     if relinked:
