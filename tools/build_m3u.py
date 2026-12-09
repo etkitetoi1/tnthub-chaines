@@ -40,7 +40,7 @@ def read_logos():
 def main():
     channels = load_kodi_channels(CHANNELS)
     logos = read_logos()
-    channels.sort(key=lambda c: (GROUP_ORDER.get(c["kodiGroup"], 9), c.get("number") or 9999, c["name"].lower()))
+    channels.sort(key=lambda c: (GROUP_ORDER.get(c["kodiGroup"], 9), c.get("number") or 9999, c.get("kodiCountry", ""), c["name"].lower()))
     lines = ["#EXTM3U"]
     count, with_logo, groups = 0, 0, {}
     for c in channels:
