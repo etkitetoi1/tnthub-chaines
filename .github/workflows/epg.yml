@@ -29,6 +29,14 @@ jobs:
             echo "::error::tools/build_epg.py n'est pas la dernière version (fonction borrow_images absente). Remplace ce fichier."
             exit 1
           fi
+          if [ ! -f channels.json ]; then
+            echo "::error::channels.json est introuvable à la racine du dépôt (branche $(git branch --show-current)). Restaure-le depuis l'historique du fichier (onglet Code, bouton History) puis relance."
+            exit 1
+          fi
+          if ! grep -q "def fetch_kodi_guide" tools/build_epg.py; then
+            echo "::error::tools/build_epg.py n'est pas la dernière version (relais du guide Kodi absent). Remplace ce fichier."
+            exit 1
+          fi
           if [ ! -f tools/kodi_channels.py ]; then
             echo "::error::tools/kodi_channels.py manque (nouveau fichier, à ajouter dans le dossier tools)."
             exit 1
