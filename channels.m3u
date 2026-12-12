@@ -1,0 +1,307 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="tf1" tvg-name="TF1" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~f2b6de26acc4dc3e.png/480x480/quality/100/tf1.png" tvg-chno="1" group-title="TNT",TF1
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tf1plus/get_live_url/?item_id=tf1
+#EXTINF:-1 tvg-id="france2" tvg-name="France 2" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~606394a5b095653a.png/480x480/quality/100/france-2.png" tvg-chno="2" group-title="TNT",France 2
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/francetv/get_live_url/?item_id=france-2
+#EXTINF:-1 tvg-id="france3" tvg-name="France 3" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~61eebbb6e38360ae.png/480x480/quality/100/france-3.png" tvg-chno="3" group-title="TNT",France 3
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/francetv/get_live_url/?item_id=france-3
+#EXTINF:-1 tvg-id="france4" tvg-name="France 4" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~e02946cfb82e5310.png/480x480/quality/100/france-4.png" tvg-chno="4" group-title="TNT",France 4
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/francetv/get_live_url/?item_id=france-4
+#EXTINF:-1 tvg-id="france5" tvg-name="France 5" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~5f611b705ca3f017.png/480x480/quality/100/france-5.png" tvg-chno="5" group-title="TNT",France 5
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/francetv/get_live_url/?item_id=france-5
+#EXTINF:-1 tvg-id="m6" tvg-name="M6" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~46c2dbade9ac9fed.png/480x480/quality/100/m6.png" tvg-chno="6" group-title="TNT",M6
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/6play/get_live_url/?item_id=m6
+#EXTINF:-1 tvg-id="arte" tvg-name="Arte" tvg-logo="https://focus.telerama.fr/500x500/0000/00/01/clear-2544.png" tvg-chno="7" group-title="TNT",Arte
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/arte/get_live_url/?item_id=arte
+#EXTINF:-1 tvg-id="lcp" tvg-name="LCP / Public Sénat" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~080eb27517dd16c6.png/480x480/quality/100/la-chaine-parlementaire.png" tvg-chno="8" group-title="TNT",LCP / Public Sénat
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/lcp/get_live_url/?item_id=lcp
+#EXTINF:-1 tvg-id="w9" tvg-name="W9" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~15acfc705e2d4dd8.png/480x480/quality/100/w9.png" tvg-chno="9" group-title="TNT",W9
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/6play/get_live_url/?item_id=w9
+#EXTINF:-1 tvg-id="tmc" tvg-name="TMC" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~b2c9618d914140d0.png/480x480/quality/100/tmc.png" tvg-chno="10" group-title="TNT",TMC
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tf1plus/get_live_url/?item_id=tmc
+#EXTINF:-1 tvg-id="tfx" tvg-name="TFX" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~71e551462d6114e5.png/480x480/quality/100/tfx.png" tvg-chno="11" group-title="TNT",TFX
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tf1plus/get_live_url/?item_id=tfx
+#EXTINF:-1 tvg-id="gulli" tvg-name="Gulli" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~059a8175b83117fd.png/480x480/quality/100/gulli.png" tvg-chno="12" group-title="TNT",Gulli
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/6play/get_live_url/?item_id=gulli
+#EXTINF:-1 tvg-id="bfmtv" tvg-name="BFM TV" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~9048e02338fb1134.png/480x480/quality/100/bfmtv.png" tvg-chno="13" group-title="TNT",BFM TV
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/bfmtv/get_live_url/?item_id=BFM TV
+#EXTINF:-1 tvg-id="cnews" tvg-name="CNews" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~952ec4ae63b20c1b.png/480x480/quality/100/cnews.png" tvg-chno="14" group-title="TNT",CNews
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/mycanal/get_live_url/?item_id=cnews
+#EXTINF:-1 tvg-id="lci" tvg-name="LCI" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~1314d39cfeea2a5c.png/480x480/quality/100/lci-la-chaine-info.png" tvg-chno="15" group-title="TNT",LCI
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/lci/get_live_url/?item_id=lci
+#EXTINF:-1 tvg-id="franceinfo" tvg-name="franceinfo" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~367eff2d23ab1357.png/480x480/quality/100/franceinfo.png" tvg-chno="16" group-title="TNT",franceinfo
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/francetv/get_live_url/?item_id=franceinfo
+#EXTINF:-1 tvg-id="cstar" tvg-name="CStar" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~9583d8a6fa9d6ade.png/480x480/quality/100/cstar.png" tvg-chno="17" group-title="TNT",CStar
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/mycanal/get_live_url/?item_id=cstar
+#EXTINF:-1 tvg-id="t18" tvg-name="T18" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~3deccc95e7e75463.png/480x480/quality/100/t18.png" tvg-chno="18" group-title="TNT",T18
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/t18/get_live_url/?item_id=t18
+#EXTINF:-1 tvg-id="novo19" tvg-name="Novo19" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~113b817bb2e5c3a6.png/480x480/quality/100/novo19.png" tvg-chno="19" group-title="TNT",Novo19
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/novo19/get_live_url/?item_id=novo19
+#EXTINF:-1 tvg-id="tf1sf" tvg-name="TF1 Séries Films" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~3104ccb3015a8669.png/480x480/quality/100/tf1-series-films.png" tvg-chno="20" group-title="TNT",TF1 Séries Films
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tf1plus/get_live_url/?item_id=tf1-series-films
+#EXTINF:-1 tvg-id="lequipe" tvg-name="L'Équipe" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/lequipe.png" tvg-chno="21" group-title="TNT",L'Équipe
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/lequipe/get_live_url/?item_id=lequipe
+#EXTINF:-1 tvg-id="6ter" tvg-name="6ter" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~ceee54072118570a.png/480x480/quality/100/6ter.png" tvg-chno="22" group-title="TNT",6ter
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/6play/get_live_url/?item_id=6ter
+#EXTINF:-1 tvg-id="rmcstory" tvg-name="RMC Story" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~56b83775344955b8.png/480x480/quality/100/rmc-story.png" tvg-chno="23" group-title="TNT",RMC Story
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/rmcplus/get_live_url/?item_id=RMC%20STORY
+#EXTINF:-1 tvg-id="rmcdec" tvg-name="RMC Découverte" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~a95c9fa646201300.png/480x480/quality/100/rmc-decouverte.png" tvg-chno="24" group-title="TNT",RMC Découverte
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/rmcplus/get_live_url/?item_id=RMC%20D%C3%A9couverte
+#EXTINF:-1 tvg-id="rmclife" tvg-name="RMC Life" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~91bf2b7762746d0c.png/480x480/quality/100/rmc-life.png" tvg-chno="25" group-title="TNT",RMC Life
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/rmcplus/get_live_url/?item_id=RMC%20Life
+#EXTINF:-1 tvg-id="free934" tvg-name="MATÉLÉ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU-fw_3XheZXvJcMifXn55ypj6IQI0IIgNL1zhQjptujNtglQJQaAbhOLA2pA&amp;s" tvg-chno="934" group-title="Régions",MATÉLÉ
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/matele/get_live_url/?item_id=matele
+#EXTINF:-1 tvg-id="free937" tvg-name="20 Minutes TV Île-de-France" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/20minutes.png" tvg-chno="937" group-title="Régions",20 Minutes TV Île-de-France
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/20minutes/get_live_url/?item_id=20minutes
+#EXTINF:-1 tvg-id="free938" tvg-name="Le Figaro TV Île-de-France" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/figarotv_ile_de_france.png" tvg-chno="938" group-title="Régions",Le Figaro TV Île-de-France
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/figarotv/get_live_url/?item_id=figarotv
+#EXTINF:-1 tvg-id="free940" tvg-name="TV78" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/TV78100x100COULEUR.png" tvg-chno="940" group-title="Régions",TV78
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tv78/get_live_url/?item_id=tvv78
+#EXTINF:-1 tvg-id="free944" tvg-name="Moselle TV" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/moselletv.png" tvg-chno="944" group-title="Régions",Moselle TV
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/moselletv/get_live_url/?item_id=moselletv
+#EXTINF:-1 tvg-id="free951" tvg-name="Val de Loire TV" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/tvt.png" tvg-chno="951" group-title="Régions",Val de Loire TV
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tvt/get_live_url/?item_id=tvt
+#EXTINF:-1 tvg-id="free952" tvg-name="BIP TV" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/biptv.png" tvg-chno="952" group-title="Régions",BIP TV
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/biptv/get_live_url/?item_id=biptv
+#EXTINF:-1 tvg-id="free955" tvg-name="TVR" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/tvr.png" tvg-chno="955" group-title="Régions",TVR
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tvr/get_live_url/?item_id=tvr
+#EXTINF:-1 tvg-id="free956" tvg-name="Tébésud" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/2/20/T%C3%A9b%C3%A9Sud_logo_2013.png" tvg-chno="956" group-title="Régions",Tébésud
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tebeo/get_live_url/?item_id=tebeo
+#EXTINF:-1 tvg-id="free958" tvg-name="LMtv Sarthe" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~6db902fe1c335a98.png/480x480/quality/100/lm-tv-sarthe.png" tvg-chno="958" group-title="Régions",LMtv Sarthe
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/lmtv/get_live_url/?item_id=lmtv
+#EXTINF:-1 tvg-id="free960" tvg-name="TLC" tvg-logo="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1097/canal-ouah/CHN43FB/CHN43FB_1097_20240611-L4JP?=.png" tvg-chno="960" group-title="Régions",TLC
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tlc/get_live_url/?item_id=tlc
+#EXTINF:-1 tvg-id="telenantes" tvg-name="Télénantes" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~c13f589440531485.png/480x480/quality/100/telenantes.png" tvg-chno="961" group-title="Régions",Télénantes
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/telenantes/get_live_url/?item_id=telenantes
+#EXTINF:-1 tvg-id="free962" tvg-name="TV Vendée" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TV_Vendee_color.png" tvg-chno="962" group-title="Régions",TV Vendée
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tvvendee/get_live_url/?item_id=tvvendee
+#EXTINF:-1 tvg-id="free966" tvg-name="TL7" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TL7_Saint_etienne_color.png" tvg-chno="966" group-title="Régions",TL7
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tl7/get_live_url/?item_id=tl7
+#EXTINF:-1 tvg-id="free968" tvg-name="TG+" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/tgplus.png" tvg-chno="968" group-title="Régions",TG+
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tgplus/get_live_url/?item_id=tgplus
+#EXTINF:-1 tvg-id="free970" tvg-name="8 Mont-Blanc" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~13cb973b12bc553a.png/480x480/quality/100/8-mont-blanc.png" tvg-chno="970" group-title="Régions",8 Mont-Blanc
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tv8montblanc/get_live_url/?item_id=tv8montblanc
+#EXTINF:-1 tvg-id="tv7" tvg-name="TV7 Bordeaux" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~4f1c8ecf76e8af37.png/480x480/quality/100/tv7-bordeaux.png" tvg-chno="974" group-title="Régions",TV7 Bordeaux
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tv7bordeaux/get_live_url/?item_id=tv7bordeaux
+#EXTINF:-1 tvg-id="free976" tvg-name="TVPI" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~60bc9ce69aa38f02.png/480x480/quality/100/tvpi.png" tvg-chno="976" group-title="Régions",TVPI
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tvpifr/get_live_url/?item_id=tvpifr
+#EXTINF:-1 tvg-id="free981" tvg-name="TéléPaese" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Tele_Paese_color.png" tvg-chno="981" group-title="Régions",TéléPaese
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/telepaese/get_live_url/?item_id=telepaese
+#EXTINF:-1 tvg-id="kodi_antennereunion" tvg-name="Antenne Réunion" tvg-logo="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/160005/canal-ouah/CHN43FB/ANTENNEREUNION_myCANAL_640x480?=.png" group-title="Régions",Antenne Réunion
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/antennereunion/get_live_url/?item_id=antennereunion
+#EXTINF:-1 tvg-id="kodi-bfm-regions" tvg-name="BFM Régions" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/bfmregions.png" group-title="Régions",BFM Régions
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/bfmtv/get_live_url/?item_id=BFM_regions
+#EXTINF:-1 tvg-id="kodi-france3regions" tvg-name="France 3 Régions" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/france3regions.png" group-title="Régions",France 3 Régions
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/france3regions/get_live_url/?item_id=france3regions
+#EXTINF:-1 tvg-id="kodi_la_1ere" tvg-name="La 1ère" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/la1ere.png" group-title="Régions",La 1ère
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/la_1ere/get_live_url/?item_id=la_1ere
+#EXTINF:-1 tvg-id="kodi_tntv" tvg-name="Tahiti Nui Télévision" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/tntv.png" group-title="Régions",Tahiti Nui Télévision
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tntv/get_live_url/?item_id=tntv
+#EXTINF:-1 tvg-id="kodi_tv7colmar" tvg-name="TV7 Colmar" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/tv7colmar.png" group-title="Régions",TV7 Colmar
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tv7colmar/get_live_url/?item_id=tv7colmar
+#EXTINF:-1 tvg-id="kodi_tvmonaco" tvg-name="TvMonaco" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/tvmonaco.png" group-title="Régions",TvMonaco
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/tvmonaco/get_live_url/?item_id=tvmonaco
+#EXTINF:-1 tvg-id="kodi-matele" tvg-name="viàMaTélé" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/viamatele100x100couleur.png" group-title="Régions",viàMaTélé
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/via_matele/get_live_url/?item_id=matele
+#EXTINF:-1 tvg-id="kodi_viavosges" tvg-name="viàVosges" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/viavosges.png" group-title="Régions",viàVosges
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/via/get_live_url/?item_id=viavosges
+#EXTINF:-1 tvg-id="free27" tvg-name="TV5 Monde" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~0231873fab336015.png/480x480/quality/100/tv5monde.png" tvg-chno="27" group-title="Autres",TV5 Monde
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/tv5monde/get_live_url/?item_id=tv5mondefbs
+#EXTINF:-1 tvg-id="free201" tvg-name="Equidia" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~cef3a55acddd13b3.png/480x480/quality/100/equidia.png" tvg-chno="201" group-title="Autres",Equidia
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/equidia/get_live_url/?item_id=equidia-live2
+#EXTINF:-1 tvg-id="free202" tvg-name="Sport en France" tvg-logo="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1080/canal-ouah/CHN43FB/CHN43FB_1080_20240206-ykFF?=.png" tvg-chno="202" group-title="Autres",Sport en France
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/sportenfrance/get_live_url/?item_id=sportenfrance
+#EXTINF:-1 tvg-id="free431" tvg-name="Tech & Co" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/SFR100x100COLORTECHCO.png" tvg-chno="431" group-title="Autres",Tech & Co
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/rmcplus/get_live_url/?item_id=TECH
+#EXTINF:-1 tvg-id="free482" tvg-name="KTO" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~1f0a26a873b15a88.png/480x480/quality/100/kto.png" tvg-chno="482" group-title="Autres",KTO
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/kto/get_live_url/?item_id=kto
+#EXTINF:-1 tvg-id="free601" tvg-name="BFM 2" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFM2coul.png" tvg-chno="601" group-title="Autres",BFM 2
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/bfmtv/get_live_url/?item_id=BFM2
+#EXTINF:-1 tvg-id="free602" tvg-name="BFM Business" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~7eb91da112d351e5.png/480x480/quality/100/bfm-business.png" tvg-chno="602" group-title="Autres",BFM Business
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/bfmtv/get_live_url/?item_id=BFM Business
+#EXTINF:-1 tvg-id="free606" tvg-name="CNews Prime" tvg-logo="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1172/canal-ouah/CHN43FB/CHN43FB_1172_20251124-fNSv?=.png" tvg-chno="606" group-title="Autres",CNews Prime
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/mycanal/get_live_url/?item_id=cnews_prime
+#EXTINF:-1 tvg-id="free607" tvg-name="B Smart" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/bsmart.png" tvg-chno="607" group-title="Autres",B Smart
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/bsmart/get_live_url/?item_id=bsmart
+#EXTINF:-1 tvg-id="france24" tvg-name="France 24" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~afbbeba076c073d9.png/480x480/quality/100/france-24.png" tvg-chno="650" group-title="Autres",France 24
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/france24/get_live_url/?item_id=france24
+#EXTINF:-1 tvg-id="euronews" tvg-name="Euronews" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~648eb1fd8a151da0.png/480x480/quality/100/euronews.png" tvg-chno="657" group-title="Autres",Euronews
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/euronews/get_live_url/?item_id=euronews
+#EXTINF:-1 tvg-id="be_ab3" tvg-name="AB3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/AB3_2025.svg/500px-AB3_2025.svg.png" group-title="Autres",AB3
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/abbe/get_live_url/?item_id=ab3
+#EXTINF:-1 tvg-id="be_abxplore" tvg-name="ABXPLORE" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/abxplore.png" group-title="Autres",ABXPLORE
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/abbe/get_live_url/?item_id=abxplore
+#EXTINF:-1 tvg-id="be_actv" tvg-name="Antenne Centre TV" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/actv.png" group-title="Autres",Antenne Centre TV
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/actv/get_live_url/?item_id=actv
+#EXTINF:-1 tvg-id="be_atv" tvg-name="ATV (Antwerpen)" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/atv.png" group-title="Autres",ATV (Antwerpen)
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/atv/get_live_url/?item_id=atv
+#EXTINF:-1 tvg-id="be_bel-rtl" tvg-name="BEL RTL" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/1/1a/Bel_RTL_logo_2018.png" group-title="Autres",BEL RTL
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/rtlplaybe/get_live_url/?item_id=bel_rtl
+#EXTINF:-1 tvg-id="be_bouke" tvg-name="Bouké" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/bouke.png" group-title="Autres",Bouké
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/bouke/get_live_url/?item_id=bouke
+#EXTINF:-1 tvg-id="be_bruzz" tvg-name="BRUZZ (Brussel)" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/bruzz.png" group-title="Autres",BRUZZ (Brussel)
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/bruzz/get_live_url/?item_id=bruzz
+#EXTINF:-1 tvg-id="be_bx1" tvg-name="BX1" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/bx1.png" group-title="Autres",BX1
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/bx1/get_live_url/?item_id=bx1
+#EXTINF:-1 tvg-id="be_canalzoom" tvg-name="Canal Zoom" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/canalzoom.png" group-title="Autres",Canal Zoom
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/canalzoom/get_live_url/?item_id=canalzoom
+#EXTINF:-1 tvg-id="be_canvas" tvg-name="Canvas" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~86a0a6b6ce187d6b.png/480x480/quality/100/canvas.png" group-title="Autres",Canvas
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/vrt/get_live_url/?item_id=canvas
+#EXTINF:-1 tvg-id="be_citymusic" tvg-name="City-Music" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/citymusic.png" group-title="Autres",City-Music
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/citymusic/get_live_url/?item_id=citymusic
+#EXTINF:-1 tvg-id="be_club-rtl" tvg-name="CLUB RTL" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~3891d0661b7ffc86.png/480x480/quality/100/club-rtl.png" group-title="Autres",CLUB RTL
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/rtlplaybe/get_live_url/?item_id=club_rtl
+#EXTINF:-1 tvg-id="be_contact" tvg-name="Contact" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/contact.png" group-title="Autres",Contact
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/rtlplaybe/get_live_url/?item_id=contact
+#EXTINF:-1 tvg-id="be_focuswtv" tvg-name="Focus & WTV (West-Vlaanderen)" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/focuswtv.png" group-title="Autres",Focus & WTV (West-Vlaanderen)
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/focuswtv/get_live_url/?item_id=focuswtv
+#EXTINF:-1 tvg-id="be_hln-live" tvg-name="HLN Live" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/hln_live.png" group-title="Autres",HLN Live
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/hln/get_live_url/?item_id=hln_live
+#EXTINF:-1 tvg-id="be_ketnet" tvg-name="Ketnet" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/ketnet.png" group-title="Autres",Ketnet
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/vrt/get_live_url/?item_id=ketnet
+#EXTINF:-1 tvg-id="be_ln24" tvg-name="LN24" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/ln24.png" group-title="Autres",LN24
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/ln24/get_live_url/?item_id=ln24
+#EXTINF:-1 tvg-id="be_mnm" tvg-name="MNM" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/mnm.png" group-title="Autres",MNM
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/mnm/get_live_url/?item_id=mnm
+#EXTINF:-1 tvg-id="be_notele" tvg-name="notélé" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/notele.png" group-title="Autres",notélé
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/notele/get_live_url/?item_id=notele
+#EXTINF:-1 tvg-id="be_nrjhitstvbe" tvg-name="NRJ Hits TV" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/nrjhitstvbe.png" group-title="Autres",NRJ Hits TV
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/nrjhitstvbe/get_live_url/?item_id=nrjhitstvbe
+#EXTINF:-1 tvg-id="be_plug-rtl" tvg-name="PLUG RTL" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~b97d3ec813b50c9a.png/480x480/quality/100/plug-rtl.png" group-title="Autres",PLUG RTL
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/rtlplaybe/get_live_url/?item_id=plug_rtl
+#EXTINF:-1 tvg-id="be_robtv" tvg-name="ROB-tv (Oost-Brabant)" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/robtv.png" group-title="Autres",ROB-tv (Oost-Brabant)
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/robtv/get_live_url/?item_id=robtv
+#EXTINF:-1 tvg-id="be_rtc" tvg-name="RTC Télé Liège" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/rtc.png" group-title="Autres",RTC Télé Liège
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/rtc/get_live_url/?item_id=rtc
+#EXTINF:-1 tvg-id="be_rtl-district" tvg-name="RTL district" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/rtlplay.png" group-title="Autres",RTL district
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/rtlplaybe/get_live_url/?item_id=rtl_district
+#EXTINF:-1 tvg-id="be_rtl-tvi" tvg-name="RTL-TVI" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~8054f5248406c04a.png/480x480/quality/100/rtl-tvi.png" group-title="Autres",RTL-TVI
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/rtlplaybe/get_live_url/?item_id=rtl_tvi
+#EXTINF:-1 tvg-id="be_tvcom" tvg-name="TV Com" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/tvcom.png" group-title="Autres",TV Com
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/tvcom/get_live_url/?item_id=tvcom
+#EXTINF:-1 tvg-id="be_tvlux" tvg-name="TV Lux" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/tvlux.png" group-title="Autres",TV Lux
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/tvlux/get_live_url/?item_id=tvlux
+#EXTINF:-1 tvg-id="be_tvoost" tvg-name="TV Oost (Oost-Vlaanderen)" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/tvoost.png" group-title="Autres",TV Oost (Oost-Vlaanderen)
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/tvoost/get_live_url/?item_id=tvoost
+#EXTINF:-1 tvg-id="be_tvl" tvg-name="TVL (Limburg)" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/tvl.png" group-title="Autres",TVL (Limburg)
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/tvl/get_live_url/?item_id=tvl
+#EXTINF:-1 tvg-id="be_telemb" tvg-name="Télé MB" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/telemb.png" group-title="Autres",Télé MB
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/telemb/get_live_url/?item_id=telemb
+#EXTINF:-1 tvg-id="be_telesambre" tvg-name="Télésambre" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/telesambre.png" group-title="Autres",Télésambre
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/telesambre/get_live_url/?item_id=telesambre
+#EXTINF:-1 tvg-id="be_een" tvg-name="Één" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/be/een.png" group-title="Autres",Één
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/vrt/get_live_url/?item_id=een
+#EXTINF:-1 tvg-id="ch_alpenwelle" tvg-name="alpen-welle" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/awpluslogo.png" group-title="Autres",alpen-welle
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/alpenwelle/get_live_url/?item_id=alpenwelle
+#EXTINF:-1 tvg-id="ch_blick" tvg-name="Blick" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/blick.png" group-title="Autres",Blick
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/blick/get_live_url/?item_id=blick
+#EXTINF:-1 tvg-id="ch_canal9" tvg-name="CANAL9" tvg-logo="https://static.teleboy.ch/shared/stations/408/icon320_light.png?v2023_48_0" group-title="Autres",CANAL9
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/canal9/get_live_url/?item_id=canal9
+#EXTINF:-1 tvg-id="ch_canalalpha" tvg-name="CANALALPHA" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/canalalpha.png" group-title="Autres",CANALALPHA
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/canalalpha/get_live_url/?item_id=canalalpha
+#EXTINF:-1 tvg-id="ch_carac1" tvg-name="CARAC1" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/carac1.png" group-title="Autres",CARAC1
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/carac/get_live_url/?item_id=CARAC1
+#EXTINF:-1 tvg-id="ch_carac2" tvg-name="CARAC2" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/carac2.png" group-title="Autres",CARAC2
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/carac/get_live_url/?item_id=CARAC2
+#EXTINF:-1 tvg-id="ch_carac3" tvg-name="CARAC3" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/carac3.png" group-title="Autres",CARAC3
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/carac/get_live_url/?item_id=CARAC3
+#EXTINF:-1 tvg-id="ch_carac4" tvg-name="CARAC4" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/carac4.png" group-title="Autres",CARAC4
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/carac/get_live_url/?item_id=CARAC4
+#EXTINF:-1 tvg-id="ch_dieneuezeit" tvg-name="Die Neue Zeit" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/dieneuezeit.png" group-title="Autres",Die Neue Zeit
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/dieneuezeit/get_live_url/?item_id=dieneuezeit
+#EXTINF:-1 tvg-id="ch_dieutv" tvg-name="DieuTV" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/dieutv.png" group-title="Autres",DieuTV
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/dieutv/get_live_url/?item_id=dieutv
+#EXTINF:-1 tvg-id="ch_dritatv" tvg-name="DritaTV" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/dritatv.png" group-title="Autres",DritaTV
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/dritatv/get_live_url/?item_id=dritatv
+#EXTINF:-1 tvg-id="ch_latele" tvg-name="LATELE" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/latele.png" group-title="Autres",LATELE
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/latele/get_live_url/?item_id=latele
+#EXTINF:-1 tvg-id="ch_lfmtv" tvg-name="LFM TV" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/lfmtv.png" group-title="Autres",LFM TV
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/lfmtv/get_live_url/?item_id=lfmtv
+#EXTINF:-1 tvg-id="ch_lemanbleu" tvg-name="Léman Bleu" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/lemanbleu.png" group-title="Autres",Léman Bleu
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/lemanbleu/get_live_url/?item_id=lemanbleu
+#EXTINF:-1 tvg-id="ch_rsila1" tvg-name="RSI La 1" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/rsila1.png" group-title="Autres",RSI La 1
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=rsila1
+#EXTINF:-1 tvg-id="ch_rsila2" tvg-name="RSI La 2" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/rsila2.png" group-title="Autres",RSI La 2
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=rsila2
+#EXTINF:-1 tvg-id="ch_rtraufsrf1" tvg-name="RTR auf SRF 1" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/rtraufsrf1.png" group-title="Autres",RTR auf SRF 1
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=rtraufsrf1
+#EXTINF:-1 tvg-id="ch_rtraufsrf2" tvg-name="RTR auf SRF 2" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/rtraufsrf2.png" group-title="Autres",RTR auf SRF 2
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=rtraufsrf2
+#EXTINF:-1 tvg-id="ch_rtraufsrfinfo" tvg-name="RTR auf SRF Info" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/rtraufsrfinfo.png" group-title="Autres",RTR auf SRF Info
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=rtraufsrfinfo
+#EXTINF:-1 tvg-id="ch_rtscouleur3" tvg-name="RTS Couleur 3" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/rtscouleur3.png" group-title="Autres",RTS Couleur 3
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=rtscouleur3
+#EXTINF:-1 tvg-id="ch_rtsdeux" tvg-name="RTS Deux" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~96e7582dedb5aa8e.png/480x480/quality/100/rts-deux.png" group-title="Autres",RTS Deux
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=rtsdeux
+#EXTINF:-1 tvg-id="ch_rtsinfo" tvg-name="RTS Info" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/rtsinfo.png" group-title="Autres",RTS Info
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=rtsinfo
+#EXTINF:-1 tvg-id="ch_rtsun" tvg-name="RTS Un" tvg-logo="https://www.programme-tv.net/imgre/fit/~2~channel~86b9c7fb157c9a56.png/480x480/quality/100/rts-un.png" group-title="Autres",RTS Un
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=rtsun
+#EXTINF:-1 tvg-id="ch_srf1" tvg-name="SRF 1" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/srf1.png" group-title="Autres",SRF 1
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=srf1
+#EXTINF:-1 tvg-id="ch_srfinfo" tvg-name="SRF Info" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/srfinfo.png" group-title="Autres",SRF Info
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=srfinfo
+#EXTINF:-1 tvg-id="ch_srfzwei" tvg-name="SRF Zwei" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/srfzwei.png" group-title="Autres",SRF Zwei
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/srgssr/get_live_url/?item_id=srfzwei
+#EXTINF:-1 tvg-id="ch_telem1" tvg-name="Tele M1" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/telem1.png" group-title="Autres",Tele M1
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/telem1/get_live_url/?item_id=telem1
+#EXTINF:-1 tvg-id="ch_teleticino" tvg-name="Teleticino" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/teleticino.png" group-title="Autres",Teleticino
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/teleticino/get_live_url/?item_id=teleticino
+#EXTINF:-1 tvg-id="ch_tvm3" tvg-name="TVM3" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ch/tvm3.png" group-title="Autres",TVM3
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ch/tvm3/get_live_url/?item_id=tvm3
+#EXTINF:-1 tvg-id="kodi_24h" tvg-name="Canal 24 horas" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/es/24h.png" group-title="Autres",Canal 24 horas
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/es/rtve/get_live_url/?item_id=24h
+#EXTINF:-1 tvg-id="kodi_la1" tvg-name="La 1 (RTVE)" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/es/la1.png" group-title="Autres",La 1 (RTVE)
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/es/rtve/get_live_url/?item_id=la1
+#EXTINF:-1 tvg-id="kodi_la2" tvg-name="La 2 (RTVE)" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/es/la2.png" group-title="Autres",La 2 (RTVE)
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/es/rtve/get_live_url/?item_id=la2
+#EXTINF:-1 tvg-id="es_paramountchannel-es" tvg-name="Paramount Channel (ES)" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/es/paramountchannel_es.png" group-title="Autres",Paramount Channel (ES)
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/es/paramountchannel_es/get_live_url/?item_id=paramountchannel_es
+#EXTINF:-1 tvg-id="kodi_realmadridtv" tvg-name="Real Madrid TV" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/es/realmadridtv.png" group-title="Autres",Real Madrid TV
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/es/realmadridtv/get_live_url/?item_id=realmadridtv
+#EXTINF:-1 tvg-id="kodi_tdp" tvg-name="Teledeporte" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/es/tdp.png" group-title="Autres",Teledeporte
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/es/rtve/get_live_url/?item_id=tdp
+#EXTINF:-1 tvg-id="es_trece" tvg-name="Trece" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/es/trece.png" group-title="Autres",Trece
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/es/trece/get_live_url/?item_id=trece
+#EXTINF:-1 tvg-id="kodi_spectacles_et_culture" tvg-name="Culturebox" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/culturebox.png" group-title="Autres",Culturebox
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/francetv/get_live_url/?item_id=spectacles-et-culture
+#EXTINF:-1 tvg-id="kodi-equidia-racing" tvg-name="Equidia Racing" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/equidiar.png" group-title="Autres",Equidia Racing
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/equidia/get_live_url/?item_id=equidia-racing
+#EXTINF:-1 tvg-id="kodi-equidia-racinggalop" tvg-name="Equidia Racing Galop" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/equidiaracinggalop.png" group-title="Autres",Equidia Racing Galop
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/equidia/get_live_url/?item_id=equidia-racinggalop
+#EXTINF:-1 tvg-id="kodi-equidia-racingmag" tvg-name="Equidia Racing Mag" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/equidiaracingmag.png" group-title="Autres",Equidia Racing Mag
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/equidia/get_live_url/?item_id=equidia-racingmag
+#EXTINF:-1 tvg-id="kodi-equidia-racingtrot" tvg-name="Equidia Racing Trot" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/equidiaracingtrot.png" group-title="Autres",Equidia Racing Trot
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/equidia/get_live_url/?item_id=equidia-racingtrot
+#EXTINF:-1 tvg-id="kodi-gong" tvg-name="Gong" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/fr/gong.png" group-title="Autres",Gong
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/fr/gong/get_live_url//?item_id=gong
+#EXTINF:-1 tvg-id="mol_m24" tvg-name="M24" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/ma/m24.png" group-title="Autres",M24
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/ma/m24/get_live_url/?item_id=m24
+#EXTINF:-1 tvg-id="uk_blaze" tvg-name="Blaze" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/uk/blaze.png" group-title="Autres",Blaze
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/uk/blaze/get_live_url/?item_id=blaze
+#EXTINF:-1 tvg-id="uk_sky" tvg-name="Sky News" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/uk/skynews.png" group-title="Autres",Sky News
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/uk/sky/get_live_url/?item_id=skynews
+#EXTINF:-1 tvg-id="us_abc" tvg-name="ABC News Live" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/us/abcnews.png" group-title="Autres",ABC News Live
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/us/abcnews/get_live_url/?item_id=abcnews
+#EXTINF:-1 tvg-id="us_cbs" tvg-name="CBS News 24/7" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/us/cbsnews.png" group-title="Autres",CBS News 24/7
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/us/cbsnews/get_live_url/?item_id=cbsnews
+#EXTINF:-1 tvg-id="kodi_africa24" tvg-name="Africa 24" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/wo/africa24.png" group-title="Autres",Africa 24
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/africa24/get_live_url/?item_id=africa24
+#EXTINF:-1 tvg-id="kodi_afriquemedia" tvg-name="Afrique Media" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/wo/afriquemedia.png" group-title="Autres",Afrique Media
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/afriquemedia/get_live_url/?item_id=afriquemedia
+#EXTINF:-1 tvg-id="kodi_aljazeera" tvg-name="Al Jazeera" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/wo/aljazeera.png" group-title="Autres",Al Jazeera
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/aljazeera/get_live_url/?item_id=aljazeera
+#EXTINF:-1 tvg-id="kodi_arirang" tvg-name="Arirang" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/wo/arirang.png" group-title="Autres",Arirang
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/arirang/get_live_url/?item_id=arirang
+#EXTINF:-1 tvg-id="mol_cgtn" tvg-name="CGTN" tvg-logo="https://focus.telerama.fr/500x500/0000/00/01/clear-318.png" group-title="Autres",CGTN
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/cgtn/get_live_url/?item_id=cgtn
+#EXTINF:-1 tvg-id="kodi_cgtndocumentary" tvg-name="CGTN Documentary" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/wo/cgtndocumentary.png" group-title="Autres",CGTN Documentary
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/cgtn/get_live_url/?item_id=cgtndocumentary
+#EXTINF:-1 tvg-id="kodi_channelnewsasia" tvg-name="Channel NewsAsia" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/wo/channelnewsasia.png" group-title="Autres",Channel NewsAsia
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/channelnewsasia/get_live_url/?item_id=channelnewsasia
+#EXTINF:-1 tvg-id="kodi_dw" tvg-name="DW" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/wo/dw.png" group-title="Autres",DW
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/dw/get_live_url/?item_id=dw
+#EXTINF:-1 tvg-id="kodi_nhkworld" tvg-name="NHK World" tvg-logo="https://raw.githubusercontent.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/dev/resources/media/channels/wo/nhkworld.png" group-title="Autres",NHK World
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/nhkworld/get_live_url/?item_id=nhkworld
+#EXTINF:-1 tvg-id="kodi_tv5mondeinfo" tvg-name="TV5Monde Info" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQblq2bYzk22pzh2Eb652NvyfwpDfXQp0k6b9YYytZSQyGbDXTSSxuHeQuNn9E&amp;s" group-title="Autres",TV5Monde Info
+plugin://plugin.video.catchuptvandmore/resources/lib/channels/wo/tv5monde/get_live_url/?item_id=tv5mondeinfo
